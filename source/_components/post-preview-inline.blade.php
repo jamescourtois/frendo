@@ -8,7 +8,6 @@
 								class="font-extrabold"
 						>{{ $post->title }}</a>
 				</h2>
-				<p class="m-0">{!! $post->description !!}</p>
 				<div class="mt-4">
 					@if ($post->categories)
 						@foreach ($post->categories as $i => $category)

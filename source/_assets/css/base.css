@@ -37,10 +37,10 @@ a {
 blockquote {
     @apply pl-6;
     @apply my-8;
-    @apply text-lg;
+    @apply text-2xl lg:text-3xl leading-tight;
     @apply font-normal;
     @apply italic;
-    @apply text-gray-800;
+    @apply text-current;
     @apply border-l-4;
     @apply border-blue-400;
 }
@@ -214,5 +214,11 @@ textarea {
 	::selection {
     @apply text-not-black;
     @apply bg-purple-300;
+	}
 }
+
+.post {
+	ul {
+		@apply ml-4;
+	}
 }
